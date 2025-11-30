@@ -1,0 +1,7 @@
+{
+  "name": "UniMind - Unified LLM Memory",
+  "description": "A centralized dashboard and popover extension to search, archive, and synthesize conversations across Gemini, ChatGPT, and other LLMs using semantic intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
